@@ -1,0 +1,7 @@
+*.plugin
+steampipe-plugin-paymos
+steampipe-plugin-paymos.exe
+dist/
+coverage.out
+*.test
+.DS_Store
